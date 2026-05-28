@@ -1,0 +1,8 @@
+interface:
+  display_name: "Output Quality Gate"
+  short_description: "Improve clarity, structure, and utility"
+  brand_color: "#111827"
+  default_prompt: "Use $output-quality-gate to improve the clarity and usefulness of this output."
+
+policy:
+  allow_implicit_invocation: true

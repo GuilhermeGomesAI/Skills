@@ -1,0 +1,6 @@
+interface:
+  display_name: Client Reply Draft
+  short_description: Draft controlled client replies for missing information, next steps, and budget triage.
+  default_prompt: Use $client-reply-draft to draft a reply for this construction client.
+policy:
+  allow_implicit_invocation: true

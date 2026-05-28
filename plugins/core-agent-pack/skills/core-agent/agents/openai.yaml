@@ -1,0 +1,8 @@
+interface:
+  display_name: "Core Agent"
+  short_description: "Always-on agent operating layer"
+  brand_color: "#111827"
+  default_prompt: "Use $core-agent as the baseline operating layer for this request."
+
+policy:
+  allow_implicit_invocation: true

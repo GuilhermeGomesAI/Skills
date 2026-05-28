@@ -1,0 +1,6 @@
+interface:
+  display_name: Governance Policy
+  short_description: Draft or review enterprise policies, controls, owners, exceptions, and approvals.
+  default_prompt: Use $governance-policy to draft or review this governance policy.
+policy:
+  allow_implicit_invocation: true

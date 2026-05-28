@@ -1,0 +1,6 @@
+interface:
+  display_name: Inventory Replenishment
+  short_description: Plan stock, reorder, and replenishment actions.
+  default_prompt: Use $inventory-replenishment to review this inventory list.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Legal Intake Triage
+  short_description: Triage legal intake into facts, documents, risks, and review needs.
+  default_prompt: Use $legal-intake-triage to triage this legal intake.
+policy:
+  allow_implicit_invocation: true

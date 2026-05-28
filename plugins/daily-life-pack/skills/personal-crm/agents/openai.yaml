@@ -1,0 +1,6 @@
+interface:
+  display_name: Personal CRM
+  short_description: Manage thoughtful follow-ups and relationship context.
+  default_prompt: Use $personal-crm to plan these follow-ups.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,21 @@
+{
+  "name": "payments-enterprise-pack",
+  "version": "0.1.0",
+  "description": "Premium Codex workflow pack for payment institutions, acquirers, issuers, fintechs, merchant platforms, and regulated transaction environments covering payments architecture, fraud, data protection, edge defense, resilience, and regulatory readiness.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "payments", "fintech", "pci", "pix", "open-finance", "fraud", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Payments Enterprise Pack",
+    "shortDescription": "Payments architecture, fraud, data protection, WAAP and API defense, resilience, third-party risk, regulatory readiness, and operating model workflows.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Map this payments operating model.", "Assess these payment controls and gaps.", "Design a resilience plan for this payment platform."],
+    "brandColor": "#0F3D2E"
+  }
+}

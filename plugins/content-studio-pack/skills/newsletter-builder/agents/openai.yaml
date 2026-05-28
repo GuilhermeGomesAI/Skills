@@ -1,0 +1,6 @@
+interface:
+  display_name: Newsletter Builder
+  short_description: Draft newsletter issues, subject lines, and sections.
+  default_prompt: Use $newsletter-builder to build this newsletter.
+policy:
+  allow_implicit_invocation: true

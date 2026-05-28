@@ -1,0 +1,6 @@
+interface:
+  display_name: Interview Kit
+  short_description: Prepare interview plans, questions, rubrics, and interviewer notes.
+  default_prompt: Use $interview-kit to prepare this interview kit.
+policy:
+  allow_implicit_invocation: true

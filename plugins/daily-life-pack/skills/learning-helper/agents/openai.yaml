@@ -1,0 +1,6 @@
+interface:
+  display_name: Learning Helper
+  short_description: Explain topics and build simple study plans.
+  default_prompt: Use $learning-helper to help me learn this topic.
+policy:
+  allow_implicit_invocation: true

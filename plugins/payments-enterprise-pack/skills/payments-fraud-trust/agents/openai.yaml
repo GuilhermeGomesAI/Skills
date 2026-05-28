@@ -1,0 +1,6 @@
+interface:
+  display_name: Payments Fraud Trust
+  short_description: Desenha controles de fraude, account takeover, bots e confiança transacional.
+  default_prompt: Use $payments-fraud-trust para revisar este modelo de fraude e confiança.
+policy:
+  allow_implicit_invocation: true

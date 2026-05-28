@@ -1,0 +1,6 @@
+interface:
+  display_name: Diagnosis Memo
+  short_description: Turn consulting evidence into diagnosis memos with causes, options, and risks.
+  default_prompt: Use $diagnosis-memo to draft this diagnosis memo.
+policy:
+  allow_implicit_invocation: true

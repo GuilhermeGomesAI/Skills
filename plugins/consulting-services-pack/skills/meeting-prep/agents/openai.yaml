@@ -1,0 +1,6 @@
+interface:
+  display_name: Meeting Prep
+  short_description: Prepare consulting meeting agendas, goals, questions, risks, and materials.
+  default_prompt: Use $meeting-prep to prepare this consulting meeting.
+policy:
+  allow_implicit_invocation: true

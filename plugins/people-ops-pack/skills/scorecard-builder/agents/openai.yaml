@@ -1,0 +1,6 @@
+interface:
+  display_name: Scorecard Builder
+  short_description: Build interview and evaluation scorecards with criteria and evidence prompts.
+  default_prompt: Use $scorecard-builder to build this evaluation scorecard.
+policy:
+  allow_implicit_invocation: true

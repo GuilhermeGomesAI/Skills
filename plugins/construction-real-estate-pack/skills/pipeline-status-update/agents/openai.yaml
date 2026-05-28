@@ -1,0 +1,6 @@
+interface:
+  display_name: Pipeline Status Update
+  short_description: Summarize construction pipeline stage, blockers, ownership, and next actions.
+  default_prompt: Use $pipeline-status-update to summarize this construction pipeline status.
+policy:
+  allow_implicit_invocation: true

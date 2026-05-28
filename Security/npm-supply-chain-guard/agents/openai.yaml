@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Threat Guard"
+  short_description: "Protect coding agents from repo and npm attacks"
+  default_prompt: "Use $npm-supply-chain-guard to run a threat pre-flight for this Codex, Claude Code, or Antigravity workspace, scan npm supply-chain risk, apply safe hardening if appropriate, and report whether anything must be blocked or rotated."

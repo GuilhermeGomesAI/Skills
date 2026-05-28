@@ -1,0 +1,6 @@
+interface:
+  display_name: Legal Client Communication
+  short_description: Draft client-facing legal updates with clear boundaries and review needs.
+  default_prompt: Use $legal-client-communication to draft this client update.
+policy:
+  allow_implicit_invocation: true

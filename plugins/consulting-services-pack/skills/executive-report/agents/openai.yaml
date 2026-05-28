@@ -1,0 +1,6 @@
+interface:
+  display_name: Executive Report
+  short_description: Draft executive consulting reports with findings, implications, options, and next steps.
+  default_prompt: Use $executive-report to draft this executive report.
+policy:
+  allow_implicit_invocation: true

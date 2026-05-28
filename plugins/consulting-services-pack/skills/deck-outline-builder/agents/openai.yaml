@@ -1,0 +1,6 @@
+interface:
+  display_name: Deck Outline Builder
+  short_description: Create consulting deck outlines with narrative, sections, evidence, and asks.
+  default_prompt: Use $deck-outline-builder to outline this consulting deck.
+policy:
+  allow_implicit_invocation: true

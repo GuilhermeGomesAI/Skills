@@ -1,0 +1,8 @@
+interface:
+  display_name: "SOP Builder"
+  short_description: "Turn repeated work into procedures"
+  brand_color: "#111827"
+  default_prompt: "Use $sop-builder to convert this repeated workflow into a reusable SOP."
+
+policy:
+  allow_implicit_invocation: true

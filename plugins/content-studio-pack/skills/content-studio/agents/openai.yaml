@@ -1,0 +1,6 @@
+interface:
+  display_name: Content Studio
+  short_description: Route broad content requests into the right creation workflow.
+  default_prompt: Use $content-studio to turn this idea into content assets.
+policy:
+  allow_implicit_invocation: true

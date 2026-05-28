@@ -1,0 +1,6 @@
+interface:
+  display_name: Meeting To Execution
+  short_description: Convert enterprise meetings into decisions, actions, owners, risks, and cadence.
+  default_prompt: Use $meeting-to-execution to turn this meeting into execution.
+policy:
+  allow_implicit_invocation: true

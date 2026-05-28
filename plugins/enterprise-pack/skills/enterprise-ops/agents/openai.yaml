@@ -1,0 +1,6 @@
+interface:
+  display_name: Enterprise Ops
+  short_description: Route enterprise requests across governance, risk, compliance, knowledge, vendors, and transformation.
+  default_prompt: Use $enterprise-ops to organize this enterprise request.
+policy:
+  allow_implicit_invocation: true

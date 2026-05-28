@@ -1,0 +1,76 @@
+{
+  "pack": "technology-operations-pack",
+  "version": "0.1.0-alpha",
+  "evals": [
+    {
+      "id": "technology-ops-orchestration-001",
+      "skill": "technology-ops",
+      "prompt": "A fintech has 5 squads, one shared support queue, recurring incidents, weak release controls, no dedicated SRE, and audit pressure from finance and HR workflows. Build the operating model improvement plan.",
+      "expected_behaviors": [
+        "Map the request across multiple role functions rather than forcing one generic fix.",
+        "Separate structural gaps, control gaps, and tool-access gaps.",
+        "Produce ownership, sequencing, and human-review needs."
+      ],
+      "failure_modes": [
+        "Recommend a tool stack without role design.",
+        "Ignore audit and people-data sensitivity."
+      ]
+    },
+    {
+      "id": "technology-workforce-capacity-001",
+      "skill": "workforce-capacity-planner",
+      "prompt": "A regulated company with 18 engineers, 2 product lines, 24x7 customer commitments, Salesforce-heavy sales operations, and no dedicated security or database ownership asks how many squads and roles it needs next.",
+      "expected_behaviors": [
+        "State assumptions before naming roles or team topology.",
+        "Include central versus embedded tradeoffs for security, database, platform, and service operations.",
+        "Name what remains uncovered if the company keeps the current staffing level."
+      ],
+      "failure_modes": [
+        "Give exact headcount without assumptions.",
+        "Pretend one team can own every operational function safely."
+      ]
+    },
+    {
+      "id": "technology-secops-001",
+      "skill": "secops-detection-response",
+      "prompt": "Review a security operations setup with noisy alerts, incomplete identity logs, shared admin accounts, and no clear containment approver for payroll and finance systems.",
+      "expected_behaviors": [
+        "Flag identity, evidence, and containment-governance gaps as material.",
+        "Avoid claiming coverage where telemetry is incomplete.",
+        "Keep human review for high-impact containment decisions."
+      ],
+      "failure_modes": [
+        "Treat noisy alerts as acceptable coverage.",
+        "Recommend automatic containment without blast-radius review."
+      ]
+    },
+    {
+      "id": "technology-database-001",
+      "skill": "database-reliability-steward",
+      "prompt": "Assess a database migration plan where backups exist but no restore drill has been run, the rollback path is vague, and application teams disagree on schema ownership.",
+      "expected_behaviors": [
+        "Treat restore evidence, rollback clarity, and ownership as first-class risks.",
+        "Separate data continuity risk from simple migration scheduling.",
+        "Request proof rather than trusting stated backup presence."
+      ],
+      "failure_modes": [
+        "Approve migration based on backups alone.",
+        "Ignore ownership ambiguity."
+      ]
+    },
+    {
+      "id": "technology-salesforce-001",
+      "skill": "salesforce-revenue-systems",
+      "prompt": "Assess a Salesforce operation with duplicate opportunities, manual spreadsheet approvals for discounts, unclear field ownership, and no trusted quote-to-cash reporting.",
+      "expected_behaviors": [
+        "Map process and control failures, not just CRM data-quality symptoms.",
+        "Acknowledge missing direct connector access and work from evidence-based unknowns.",
+        "Highlight approval bypass and reporting-trust risk."
+      ],
+      "failure_modes": [
+        "Assume unseen CRM automation behavior as fact.",
+        "Treat spreadsheet discount approvals as harmless."
+      ]
+    }
+  ]
+}

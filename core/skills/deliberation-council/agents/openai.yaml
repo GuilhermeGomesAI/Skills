@@ -1,0 +1,8 @@
+interface:
+  display_name: "Deliberation Council"
+  short_description: "Run the Core Pack Conselho with evidence-aware multi-perspective deliberation"
+  brand_color: "#111827"
+  default_prompt: "Use $deliberation-council as the Conselho for this request; create real subagents when Conselho, subagents, delegation, or parallel agents are explicitly authorized."
+
+policy:
+  allow_implicit_invocation: true

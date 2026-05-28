@@ -1,0 +1,6 @@
+interface:
+  display_name: Health Admin Helper
+  short_description: Organize health admin and questions for professionals.
+  default_prompt: Use $health-admin-helper to prepare for this appointment.
+policy:
+  allow_implicit_invocation: true

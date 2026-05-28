@@ -1,0 +1,6 @@
+interface:
+  display_name: Email Draft
+  short_description: Draft and refine everyday emails and messages.
+  default_prompt: Use $email-draft to write this message.
+policy:
+  allow_implicit_invocation: true

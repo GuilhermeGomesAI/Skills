@@ -1,0 +1,6 @@
+interface:
+  display_name: Spreadsheet Helper
+  short_description: Explain, clean, and summarize simple spreadsheets.
+  default_prompt: Use $spreadsheet-helper to analyze this spreadsheet.
+policy:
+  allow_implicit_invocation: true

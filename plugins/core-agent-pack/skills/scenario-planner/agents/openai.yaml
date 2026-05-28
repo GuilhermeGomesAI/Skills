@@ -1,0 +1,8 @@
+interface:
+  display_name: "Scenario Planner"
+  short_description: "Compare plausible future scenarios"
+  brand_color: "#111827"
+  default_prompt: "Use $scenario-planner to compare plausible future scenarios for this decision."
+
+policy:
+  allow_implicit_invocation: true

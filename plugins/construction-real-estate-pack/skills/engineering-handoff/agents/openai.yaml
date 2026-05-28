@@ -1,0 +1,6 @@
+interface:
+  display_name: Engineering Handoff
+  short_description: Prepare clean engineering or estimating handoffs with facts, assumptions, and open risks.
+  default_prompt: Use $engineering-handoff to prepare the technical handoff for this approved request.
+policy:
+  allow_implicit_invocation: true

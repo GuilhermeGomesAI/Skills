@@ -1,0 +1,8 @@
+interface:
+  display_name: "Human Review Gate"
+  short_description: "Decide direct use, review, or block"
+  brand_color: "#111827"
+  default_prompt: "Use $human-review-gate to decide whether this output needs human review."
+
+policy:
+  allow_implicit_invocation: true

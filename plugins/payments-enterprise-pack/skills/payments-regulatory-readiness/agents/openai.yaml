@@ -1,0 +1,6 @@
+interface:
+  display_name: Payments Regulatory Readiness
+  short_description: Traduz PCI DSS, BCB, Pix e Open Finance em controles e evidências operacionais.
+  default_prompt: Use $payments-regulatory-readiness para avaliar esta prontidão regulatória.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Enterprise AI Adoption
+  short_description: Plan enterprise AI use cases, governance, risk controls, enablement, and roadmap.
+  default_prompt: Use $enterprise-ai-adoption to plan this AI adoption roadmap.
+policy:
+  allow_implicit_invocation: true

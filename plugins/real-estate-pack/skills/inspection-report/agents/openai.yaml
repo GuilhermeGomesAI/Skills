@@ -1,0 +1,6 @@
+interface:
+  display_name: Inspection Report
+  short_description: Structure real estate inspection notes into findings, photos, risks, and actions.
+  default_prompt: Use $inspection-report to structure this inspection report.
+policy:
+  allow_implicit_invocation: true

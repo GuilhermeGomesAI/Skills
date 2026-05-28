@@ -1,0 +1,6 @@
+interface:
+  display_name: Repurpose Engine
+  short_description: Turn one source into multiple channel-ready assets.
+  default_prompt: Use $repurpose-engine to repurpose this content.
+policy:
+  allow_implicit_invocation: true

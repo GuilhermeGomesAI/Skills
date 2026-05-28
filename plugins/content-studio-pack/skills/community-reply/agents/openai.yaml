@@ -1,0 +1,6 @@
+interface:
+  display_name: Community Reply
+  short_description: Draft replies to comments, DMs, praise, criticism, and questions.
+  default_prompt: Use $community-reply to answer this comment.
+policy:
+  allow_implicit_invocation: true

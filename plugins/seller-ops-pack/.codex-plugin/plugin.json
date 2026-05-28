@@ -1,0 +1,25 @@
+{
+  "name": "seller-ops-pack",
+  "version": "0.3.0",
+  "description": "360 Codex agent pack for e-commerce and marketplace seller operations.",
+  "author": {
+    "name": "Rodrigo Pu",
+    "url": "https://github.com/rodrigopu"
+  },
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "ecommerce", "marketplace", "seller-ops", "agent-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Seller Ops Pack",
+    "shortDescription": "A 360 marketplace agent pack for listings, catalog, buyer replies, reviews, reports, conversion, ads, pricing, inventory, appeals, returns, launches, and risk.",
+    "longDescription": "A vertical agent pack for e-commerce sellers, marketplace operators, and agencies. It includes an agent instruction file, a router skill, and specialized workflows for listings, buyer replies, review mining, catalog operations, seller reports, conversion diagnostics, competitor scans, ad copy, ads campaign ops, pricing and margin, inventory replenishment, appeals, returns and disputes, product launches, and policy risk audits.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Optimize this marketplace listing.", "Analyze these reviews and propose actions.", "Audit this seller workflow for risk."],
+    "brandColor": "#2563EB"
+  }
+}

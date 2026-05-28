@@ -1,0 +1,25 @@
+{
+  "name": "content-studio-pack",
+  "version": "0.2.0",
+  "description": "360 Codex workflow pack for research-backed content planning, production, publishing, and performance review.",
+  "author": {
+    "name": "Rodrigo Pu",
+    "url": "https://github.com/rodrigopu"
+  },
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "content", "research", "marketing", "creator", "agency"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Content Studio Pack",
+    "shortDescription": "Research, briefs, scripts, calendars, repurposing, brand voice, publishing QA, SEO, social, newsletters, sponsorships, community, trends, and performance workflows.",
+    "longDescription": "A vertical workflow pack for creators, founders, and agencies who need structured content briefs, scripts, repurposed assets, editorial calendars, quality checks, fact-checking, performance insights, brand voice consistency, and publishing support with source discipline.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Turn this topic into a content brief.", "Repurpose this article into posts.", "Audit this draft before publishing."],
+    "brandColor": "#059669"
+  }
+}

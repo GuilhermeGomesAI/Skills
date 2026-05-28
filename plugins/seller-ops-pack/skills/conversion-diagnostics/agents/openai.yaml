@@ -1,0 +1,6 @@
+interface:
+  display_name: Conversion Diagnostics
+  short_description: Diagnose marketplace conversion issues across listing, price, offer, traffic, trust, and reviews.
+  default_prompt: Use $conversion-diagnostics to diagnose this conversion problem.
+policy:
+  allow_implicit_invocation: true

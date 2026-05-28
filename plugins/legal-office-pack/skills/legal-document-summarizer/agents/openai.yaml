@@ -1,0 +1,6 @@
+interface:
+  display_name: Legal Document Summarizer
+  short_description: Summarize legal documents with facts, parties, dates, and review flags.
+  default_prompt: Use $legal-document-summarizer to summarize this legal document.
+policy:
+  allow_implicit_invocation: true

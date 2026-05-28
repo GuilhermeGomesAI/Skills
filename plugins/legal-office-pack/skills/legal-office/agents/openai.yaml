@@ -1,0 +1,6 @@
+interface:
+  display_name: Legal Office
+  short_description: Route legal office requests with review-first guardrails.
+  default_prompt: Use $legal-office to organize this legal office request.
+policy:
+  allow_implicit_invocation: true

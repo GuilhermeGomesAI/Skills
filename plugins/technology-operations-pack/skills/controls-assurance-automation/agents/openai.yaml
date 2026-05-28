@@ -1,0 +1,6 @@
+interface:
+  display_name: Controls Assurance Automation
+  short_description: Map controls, evidence, review cadence, and safe automation for audit-heavy operations.
+  default_prompt: Use $controls-assurance-automation to build a controls and evidence model for this workflow.
+policy:
+  allow_implicit_invocation: true

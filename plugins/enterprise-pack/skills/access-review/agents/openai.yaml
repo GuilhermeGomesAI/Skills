@@ -1,0 +1,6 @@
+interface:
+  display_name: Access Review
+  short_description: Organize enterprise access reviews, entitlements, exceptions, and owner questions.
+  default_prompt: Use $access-review to review these access records.
+policy:
+  allow_implicit_invocation: true

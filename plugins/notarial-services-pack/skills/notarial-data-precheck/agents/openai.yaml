@@ -1,0 +1,6 @@
+interface:
+  display_name: Notarial Data Precheck
+  short_description: Pre-check notarial form data for gaps, inconsistencies, and review needs.
+  default_prompt: Use $notarial-data-precheck to check this notarial data.
+policy:
+  allow_implicit_invocation: true

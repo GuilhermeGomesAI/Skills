@@ -1,0 +1,8 @@
+interface:
+  display_name: "Premortem Engine"
+  short_description: "Find likely failures before action"
+  brand_color: "#111827"
+  default_prompt: "Use $premortem-engine to identify failure modes and mitigations for this plan."
+
+policy:
+  allow_implicit_invocation: true

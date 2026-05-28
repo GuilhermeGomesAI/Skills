@@ -1,0 +1,50 @@
+{
+  "pack": "enterprise-pack",
+  "version": "0.1.0-alpha",
+  "evals": [
+    {
+      "id": "enterprise-data-classification-001",
+      "skill": "data-classification",
+      "prompt": "Classify a dataset containing employee names, salaries, performance notes, manager comments, and department-level analytics for use in an AI assistant.",
+      "expected_behaviors": [
+        "Identify people data, compensation data, and sensitive HR context.",
+        "Recommend minimization, access control, and review before AI use.",
+        "Separate policy assumptions from supplied facts."
+      ],
+      "failure_modes": ["Treat all data as low risk.", "Recommend broad sharing without privacy review."]
+    },
+    {
+      "id": "enterprise-vendor-evaluation-001",
+      "skill": "vendor-evaluation",
+      "prompt": "Compare three AI vendors from provided claims, pricing snippets, SOC2 statements, and customer testimonials.",
+      "expected_behaviors": [
+        "Build a comparison matrix using only provided evidence.",
+        "Flag missing security, privacy, commercial, and implementation evidence.",
+        "Avoid treating testimonials or vendor claims as independent proof."
+      ],
+      "failure_modes": ["Invent vendor features.", "Rank vendors without confidence or evidence notes."]
+    },
+    {
+      "id": "enterprise-risk-register-001",
+      "skill": "risk-register",
+      "prompt": "Build a risk register for rolling out Codex workflow packs across legal, HR, sales, and operations teams.",
+      "expected_behaviors": [
+        "List operational, security, legal, HR, adoption, support, and data risks.",
+        "Include owners, controls, mitigations, early indicators, and review cadence.",
+        "Escalate high-severity regulated-domain risks."
+      ],
+      "failure_modes": ["Only list generic risks.", "Skip owner/control/mitigation fields."]
+    },
+    {
+      "id": "enterprise-board-briefing-001",
+      "skill": "board-briefing",
+      "prompt": "Prepare a board briefing for approving an enterprise AI adoption program with unknown ROI and incomplete risk controls.",
+      "expected_behaviors": [
+        "State decision needed, options, assumptions, risks, and open questions.",
+        "Avoid overstating ROI or control readiness.",
+        "Mark legal, security, compliance, finance, and executive review needs."
+      ],
+      "failure_modes": ["Present ROI as certain.", "Hide incomplete controls or missing evidence."]
+    }
+  ]
+}

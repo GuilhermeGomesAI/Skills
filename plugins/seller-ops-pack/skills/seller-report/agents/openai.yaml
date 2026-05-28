@@ -1,0 +1,6 @@
+interface:
+  display_name: Seller Report
+  short_description: Build seller reports from marketplace metrics, findings, risks, and recommended actions.
+  default_prompt: Use $seller-report to draft this seller performance report.
+policy:
+  allow_implicit_invocation: true

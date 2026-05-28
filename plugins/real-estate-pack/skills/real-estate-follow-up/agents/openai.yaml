@@ -1,0 +1,6 @@
+interface:
+  display_name: Real Estate Follow-Up
+  short_description: Draft real estate follow-ups after visits, proposals, documents, or lead interactions.
+  default_prompt: Use $real-estate-follow-up to draft this real estate follow-up.
+policy:
+  allow_implicit_invocation: true

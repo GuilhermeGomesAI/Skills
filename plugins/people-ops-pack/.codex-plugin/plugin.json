@@ -1,0 +1,21 @@
+{
+  "name": "people-ops-pack",
+  "version": "0.1.0",
+  "description": "Assistive Codex workflow pack for HR, recruiting, onboarding, and people operations.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "hr", "recruiting", "people-ops", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "People Ops Pack",
+    "shortDescription": "Job descriptions, scorecards, screening assistance, interview kits, feedback, onboarding, and employee communication.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Draft a job description.", "Create an interview scorecard.", "Prepare an onboarding plan."],
+    "brandColor": "#7E22CE"
+  }
+}

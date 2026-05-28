@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Construction Company Fit Policy",
+  "type": "object",
+  "required": [
+    "company_name",
+    "version",
+    "currency",
+    "service_areas",
+    "accepted_project_types",
+    "excluded_project_types",
+    "minimum_project_value",
+    "capacity",
+    "routing_sla",
+    "owners_by_route",
+    "risk_tolerance"
+  ],
+  "properties": {
+    "company_name": {"type": "string"},
+    "version": {"type": "string"},
+    "currency": {"type": "string"},
+    "service_areas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["country"],
+        "properties": {
+          "country": {"type": "string"},
+          "states": {"type": "array", "items": {"type": "string"}},
+          "cities": {"type": "array", "items": {"type": "string"}},
+          "max_distance_km": {"type": ["number", "null"]},
+          "notes": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "accepted_project_types": {"type": "array", "items": {"type": "string"}},
+    "excluded_project_types": {"type": "array", "items": {"type": "string"}},
+    "minimum_project_value": {
+      "type": "object",
+      "required": ["default"],
+      "properties": {
+        "default": {"type": "number"},
+        "exceptions": {"type": "array", "items": {"type": "object"}}
+      },
+      "additionalProperties": true
+    },
+    "minimum_area_m2": {
+      "type": "object",
+      "properties": {
+        "default": {"type": ["number", "null"]},
+        "exceptions": {"type": "array", "items": {"type": "object"}}
+      },
+      "additionalProperties": true
+    },
+    "capacity": {
+      "type": "object",
+      "required": ["accepting_new_work", "review_required_when"],
+      "properties": {
+        "accepting_new_work": {"type": "boolean"},
+        "earliest_start_date": {"type": ["string", "null"]},
+        "review_required_when": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "required_documents_by_stage": {
+      "type": "object",
+      "additionalProperties": {"type": "array", "items": {"type": "string"}}
+    },
+    "routing_sla": {
+      "type": "object",
+      "additionalProperties": {"type": ["string", "number", "null"]}
+    },
+    "owners_by_route": {
+      "type": "object",
+      "additionalProperties": {"type": "string"}
+    },
+    "risk_tolerance": {
+      "type": "object",
+      "additionalProperties": {"type": "string"}
+    },
+    "strategic_exceptions": {"type": "array", "items": {"type": "object"}}
+  },
+  "additionalProperties": true
+}

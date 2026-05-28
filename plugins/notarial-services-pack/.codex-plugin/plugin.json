@@ -1,0 +1,21 @@
+{
+  "name": "notarial-services-pack",
+  "version": "0.1.0",
+  "description": "Assistive Codex workflow pack for notarial and registry service operations.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "notarial", "registry", "cartorio", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Notarial Services Pack",
+    "shortDescription": "Assistive workflows for notarial intake, document checklists, data pre-check, act summaries, pending communications, e-Notariado routines, and FAQ.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Create a document checklist for this notarial act.", "Summarize these pending items for the client.", "Pre-check this notarial form for inconsistencies."],
+    "brandColor": "#7C2D12"
+  }
+}

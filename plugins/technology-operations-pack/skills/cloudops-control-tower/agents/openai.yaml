@@ -1,0 +1,6 @@
+interface:
+  display_name: CloudOps Control Tower
+  short_description: Review cloud operating models, guardrails, IAM, recovery, cost, and environment governance.
+  default_prompt: Use $cloudops-control-tower to review this cloud operating model and its guardrails.
+policy:
+  allow_implicit_invocation: true

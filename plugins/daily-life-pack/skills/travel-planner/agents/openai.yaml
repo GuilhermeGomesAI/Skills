@@ -1,0 +1,6 @@
+interface:
+  display_name: Travel Planner
+  short_description: Plan trips with itinerary, checklist, budget, and constraints.
+  default_prompt: Use $travel-planner to plan this trip.
+policy:
+  allow_implicit_invocation: true

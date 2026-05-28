@@ -1,0 +1,6 @@
+interface:
+  display_name: SecOps Detection Response
+  short_description: Review detection, triage, containment, identity risk, logging, and security response operations.
+  default_prompt: Use $secops-detection-response to assess this security operations model.
+policy:
+  allow_implicit_invocation: true

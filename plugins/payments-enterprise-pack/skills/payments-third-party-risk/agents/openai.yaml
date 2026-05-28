@@ -1,0 +1,6 @@
+interface:
+  display_name: Payments Third Party Risk
+  short_description: Avalia risco de parceiros, cloud, SaaS, processadores e dependências do ecossistema de pagamentos.
+  default_prompt: Use $payments-third-party-risk para revisar este risco de terceiros.
+policy:
+  allow_implicit_invocation: true

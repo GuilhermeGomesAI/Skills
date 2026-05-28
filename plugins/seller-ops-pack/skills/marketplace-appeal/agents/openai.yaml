@@ -1,0 +1,6 @@
+interface:
+  display_name: Marketplace Appeal
+  short_description: Draft factual marketplace appeals and evidence checklists.
+  default_prompt: Use $marketplace-appeal to draft this appeal.
+policy:
+  allow_implicit_invocation: true

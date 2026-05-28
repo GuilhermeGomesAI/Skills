@@ -1,0 +1,6 @@
+interface:
+  display_name: Scope Extraction
+  short_description: Extract structured project scope from messy construction requests and attachments.
+  default_prompt: Use $scope-extraction to extract the usable scope from this construction request.
+policy:
+  allow_implicit_invocation: true

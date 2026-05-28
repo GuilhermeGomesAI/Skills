@@ -1,0 +1,6 @@
+interface:
+  display_name: Brand Voice Keeper
+  short_description: Preserve brand voice and audit content for voice drift.
+  default_prompt: Use $brand-voice-keeper to apply this voice guide.
+policy:
+  allow_implicit_invocation: true

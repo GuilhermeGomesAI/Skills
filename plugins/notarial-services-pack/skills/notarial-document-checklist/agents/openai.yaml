@@ -1,0 +1,6 @@
+interface:
+  display_name: Notarial Document Checklist
+  short_description: Create document checklists for notarial acts from provided context.
+  default_prompt: Use $notarial-document-checklist to prepare this notarial checklist.
+policy:
+  allow_implicit_invocation: true

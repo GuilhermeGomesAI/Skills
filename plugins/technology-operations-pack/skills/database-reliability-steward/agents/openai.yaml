@@ -1,0 +1,6 @@
+interface:
+  display_name: Database Reliability Steward
+  short_description: Review backup, restore, migration, schema, access, and data lifecycle reliability.
+  default_prompt: Use $database-reliability-steward to assess this database operating model.
+policy:
+  allow_implicit_invocation: true

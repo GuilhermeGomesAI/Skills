@@ -1,0 +1,6 @@
+interface:
+  display_name: Sponsorship Proposal
+  short_description: Draft sponsor proposals, packages, and outreach.
+  default_prompt: Use $sponsorship-proposal to draft this sponsor pitch.
+policy:
+  allow_implicit_invocation: true

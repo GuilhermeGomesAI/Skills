@@ -1,0 +1,8 @@
+interface:
+  display_name: "Belief Firewall"
+  short_description: "Detect contaminated beliefs and bias"
+  brand_color: "#111827"
+  default_prompt: "Use $belief-firewall to audit whether this recommendation is trustworthy."
+
+policy:
+  allow_implicit_invocation: true

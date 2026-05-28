@@ -1,0 +1,6 @@
+interface:
+  display_name: Document Helper
+  short_description: Summarize, structure, and review everyday documents.
+  default_prompt: Use $document-helper to help with this document.
+policy:
+  allow_implicit_invocation: true

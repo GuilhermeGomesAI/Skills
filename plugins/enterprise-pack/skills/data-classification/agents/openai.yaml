@@ -1,0 +1,6 @@
+interface:
+  display_name: Data Classification
+  short_description: Classify enterprise data by sensitivity, usage, access, sharing, and review needs.
+  default_prompt: Use $data-classification to classify this data use case.
+policy:
+  allow_implicit_invocation: true

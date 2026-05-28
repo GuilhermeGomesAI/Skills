@@ -1,0 +1,6 @@
+interface:
+  display_name: Notarial Intake
+  short_description: Organize notarial intake facts, parties, documents, and pending items.
+  default_prompt: Use $notarial-intake to triage this notarial request.
+policy:
+  allow_implicit_invocation: true

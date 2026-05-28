@@ -1,0 +1,6 @@
+interface:
+  display_name: Editorial Calendar
+  short_description: Plan topics, cadence, channels, and production queue.
+  default_prompt: Use $editorial-calendar to plan this content calendar.
+policy:
+  allow_implicit_invocation: true

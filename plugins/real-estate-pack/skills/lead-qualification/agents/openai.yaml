@@ -1,0 +1,6 @@
+interface:
+  display_name: Lead Qualification
+  short_description: Qualify real estate leads by intent, fit, timing, budget, and next action.
+  default_prompt: Use $lead-qualification to qualify this real estate lead.
+policy:
+  allow_implicit_invocation: true

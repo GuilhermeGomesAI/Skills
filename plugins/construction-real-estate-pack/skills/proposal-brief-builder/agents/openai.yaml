@@ -1,0 +1,6 @@
+interface:
+  display_name: Proposal Brief Builder
+  short_description: Turn approved scope and assumptions into a proposal-ready construction brief.
+  default_prompt: Use $proposal-brief-builder to create the proposal brief for this construction opportunity.
+policy:
+  allow_implicit_invocation: true

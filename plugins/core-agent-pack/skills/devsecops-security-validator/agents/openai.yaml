@@ -1,0 +1,8 @@
+interface:
+  display_name: "DevSecOps Security Validator"
+  short_description: "Always-on security gate for technical work"
+  brand_color: "#991B1B"
+  default_prompt: "Use $devsecops-security-validator as an always-on security gate before risky coding, repository, command, dependency, CI/CD, infrastructure, secret, connector, automation, deployment, or production-data work."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,25 @@
+{
+  "name": "technology-operations-pack",
+  "version": "0.1.0",
+  "description": "Premium Codex workflow pack for enterprise technology operations, role-based orchestration, reliability, security, platform engineering, CRM systems, database stewardship, service management, controls, and staffing design.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "technology-operations", "devops", "sre", "secops", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Technology Operations Pack",
+    "shortDescription": "Role-based technology operations for CloudOps/COPS, DevOps, SRE, SecOps, database reliability, Salesforce/RevOps systems, service management, controls, and workforce planning.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": [
+      "Assess how this technology organization should improve its operating model.",
+      "Design the right role mix and squad topology for this company.",
+      "Audit the gaps across reliability, security, releases, service management, and controls."
+    ],
+    "brandColor": "#0f766e"
+  }
+}

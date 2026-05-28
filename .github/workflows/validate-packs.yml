@@ -1,0 +1,91 @@
+name: Validate workflow packs
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate pack structure
+        shell: pwsh
+        run: ./scripts/validate-pack-structure.ps1 -Root $PWD
+
+      - name: Validate audit assets
+        shell: pwsh
+        run: ./scripts/validate-audit-assets.ps1 -Root $PWD
+
+      - name: Validate behavioral eval contract
+        shell: pwsh
+        run: ./scripts/run-behavior-evals.ps1 -EvalPath ./evals/core-agent-pack/behavior-evals.json -PlanOnly
+
+      - name: Validate core agent pack
+        shell: pwsh
+        run: ./scripts/validate-core-agent-pack.ps1 -Root $PWD
+
+      - name: Smoke test PowerShell installer
+        shell: pwsh
+        run: |
+          $packs = @(
+            'core-agent-pack',
+            'daily-life-pack',
+            'seller-ops-pack',
+            'content-studio-pack',
+            'legal-office-pack',
+            'notarial-services-pack',
+            'consulting-services-pack',
+            'people-ops-pack',
+            'real-estate-pack',
+            'construction-real-estate-pack',
+            'enterprise-pack',
+            'payments-enterprise-pack',
+            'technology-operations-pack'
+          )
+          ./scripts/smoke-test-install.ps1 -Root $PWD -Packs $packs
+
+      - name: Smoke test private repository PowerShell installer
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: ./scripts/smoke-test-private-install.ps1 -Root $PWD -Pack core-agent-pack -Repository $env:GITHUB_REPOSITORY -Ref $env:GITHUB_SHA
+
+  validate-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Smoke test shell installer
+        shell: bash
+        run: |
+          packs=(
+            core-agent-pack
+            daily-life-pack
+            seller-ops-pack
+            content-studio-pack
+            legal-office-pack
+            notarial-services-pack
+            consulting-services-pack
+            people-ops-pack
+            real-estate-pack
+            construction-real-estate-pack
+            enterprise-pack
+            payments-enterprise-pack
+            technology-operations-pack
+          )
+          bash ./scripts/smoke-test-install.sh "$PWD" "${packs[@]}"
+
+      - name: Smoke test private repository shell installer
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bash ./scripts/smoke-test-private-install.sh "$PWD" core-agent-pack "$GITHUB_REPOSITORY" "$GITHUB_SHA"

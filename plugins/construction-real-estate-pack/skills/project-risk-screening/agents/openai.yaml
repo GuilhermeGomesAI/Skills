@@ -1,0 +1,6 @@
+interface:
+  display_name: Project Risk Screening
+  short_description: Flag schedule, safety, scope, document, and engineering risks before commitment.
+  default_prompt: Use $project-risk-screening to screen this construction project for major risks.
+policy:
+  allow_implicit_invocation: true

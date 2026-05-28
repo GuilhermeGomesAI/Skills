@@ -1,0 +1,6 @@
+interface:
+  display_name: Supplier Quote Request
+  short_description: Prepare controlled supplier quote requests with scope clarity and comparison readiness.
+  default_prompt: Use $supplier-quote-request to draft the supplier quote request for this project.
+policy:
+  allow_implicit_invocation: true

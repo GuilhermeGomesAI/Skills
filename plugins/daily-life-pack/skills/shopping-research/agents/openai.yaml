@@ -1,0 +1,6 @@
+interface:
+  display_name: Shopping Research
+  short_description: Compare purchase options with criteria and risk notes.
+  default_prompt: Use $shopping-research to compare these products.
+policy:
+  allow_implicit_invocation: true

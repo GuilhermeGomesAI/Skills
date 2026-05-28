@@ -1,0 +1,6 @@
+interface:
+  display_name: Payments Ops
+  short_description: Orquestra workflows de empresas de pagamentos e direciona para a skill correta.
+  default_prompt: Use $payments-ops para estruturar este problema de uma empresa de pagamentos.
+policy:
+  allow_implicit_invocation: true

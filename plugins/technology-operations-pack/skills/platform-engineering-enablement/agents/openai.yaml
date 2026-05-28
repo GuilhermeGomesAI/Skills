@@ -1,0 +1,6 @@
+interface:
+  display_name: Platform Engineering Enablement
+  short_description: Build paved roads, internal platform product boundaries, and self-service engineering workflows.
+  default_prompt: Use $platform-engineering-enablement to define the right platform engineering roadmap for these squads.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Task Inbox
+  short_description: Turn notes and pending items into prioritized next actions.
+  default_prompt: Use $task-inbox to organize these notes into tasks.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Habit Tracker
+  short_description: Build simple habit plans and review routines.
+  default_prompt: Use $habit-tracker to design this habit plan.
+policy:
+  allow_implicit_invocation: true

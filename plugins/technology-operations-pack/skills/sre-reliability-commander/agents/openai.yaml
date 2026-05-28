@@ -1,0 +1,6 @@
+interface:
+  display_name: SRE Reliability Commander
+  short_description: Improve SLIs, SLOs, alerts, toil, on-call health, and reliability ownership.
+  default_prompt: Use $sre-reliability-commander to review this service's reliability posture.
+policy:
+  allow_implicit_invocation: true

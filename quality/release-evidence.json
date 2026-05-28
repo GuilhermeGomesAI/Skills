@@ -1,0 +1,68 @@
+{
+  "version": "0.1.0-alpha",
+  "status": "gtm_candidate_pending_external_evidence",
+  "release_ref": {
+    "branch": "main",
+    "tag": "pending",
+    "commit_sha": "pending_final_release_commit"
+  },
+  "automated_evidence_required": [
+    {
+      "gate": "pack_structure_validation",
+      "source": "GitHub Actions validate-windows",
+      "artifact": "workflow run URL",
+      "status": "pending_ci_run"
+    },
+    {
+      "gate": "behavior_eval_contract_validation",
+      "source": "GitHub Actions validate-windows",
+      "artifact": "workflow run URL",
+      "status": "pending_ci_run"
+    },
+    {
+      "gate": "private_repo_powershell_install_smoke_core_pack",
+      "source": "GitHub Actions validate-windows",
+      "artifact": "workflow run URL",
+      "status": "pending_ci_run"
+    },
+    {
+      "gate": "private_repo_shell_install_smoke_core_pack",
+      "source": "GitHub Actions validate-linux",
+      "artifact": "workflow run URL",
+      "status": "pending_ci_run"
+    }
+  ],
+  "manual_evidence_required": [
+    {
+      "gate": "behavioral_eval_execution_core_pack",
+      "artifact": "eval-results.json plus transcripts and judge summary",
+      "status": "pending_real_agent_eval_run"
+    },
+    {
+      "gate": "clean_machine_install_windows",
+      "artifact": "screen/log capture from clean Windows machine",
+      "status": "pending_clean_machine_test"
+    },
+    {
+      "gate": "clean_machine_install_linux_or_macos",
+      "artifact": "screen/log capture from clean Linux/macOS machine",
+      "status": "pending_clean_machine_test"
+    },
+    {
+      "gate": "connector_and_automation_approval_flow",
+      "artifact": "recorded setup transcript showing explicit approvals before connections or automations",
+      "status": "pending_clean_machine_test"
+    },
+    {
+      "gate": "regulated_niche_human_review",
+      "artifact": "review notes from responsible domain reviewer",
+      "status": "pending_specialist_review"
+    },
+    {
+      "gate": "release_tag",
+      "artifact": "GitHub tag or release URL",
+      "status": "pending_git_tag_or_github_release"
+    }
+  ],
+  "go_to_market_rule": "Do not mark paid distribution as GO until all automated gates are green on the release commit and every manual evidence item has an artifact link or explicit accepted risk owner."
+}

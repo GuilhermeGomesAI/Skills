@@ -1,0 +1,6 @@
+interface:
+  display_name: Marketplace Listing
+  short_description: Optimize marketplace titles, bullets, descriptions, attributes, SEO, and claim safety.
+  default_prompt: Use $marketplace-listing to optimize this marketplace listing.
+policy:
+  allow_implicit_invocation: true

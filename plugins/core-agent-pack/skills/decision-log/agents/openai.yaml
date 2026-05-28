@@ -1,0 +1,8 @@
+interface:
+  display_name: "Decision Log"
+  short_description: "Record decisions and assumptions"
+  brand_color: "#111827"
+  default_prompt: "Use $decision-log to record the decision, assumptions, and review trigger."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,21 @@
+{
+  "name": "enterprise-pack",
+  "version": "0.1.0",
+  "description": "Premium Codex workflow pack for large-enterprise governance, execution, risk, compliance, knowledge, vendors, and transformation.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "enterprise", "governance", "compliance", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Enterprise Pack",
+    "shortDescription": "Governance, data classification, access reviews, executive briefs, knowledge, vendors, compliance, risks, procurement, AI adoption, board materials, audit readiness, and transformation office workflows.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Create an executive brief for this decision.", "Classify this data and usage risk.", "Build a risk register for this initiative."],
+    "brandColor": "#111827"
+  }
+}

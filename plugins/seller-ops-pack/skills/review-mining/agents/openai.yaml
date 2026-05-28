@@ -1,0 +1,6 @@
+interface:
+  display_name: Review Mining
+  short_description: Mine product reviews for themes, defects, objections, opportunities, and action items.
+  default_prompt: Use $review-mining to analyze these product reviews.
+policy:
+  allow_implicit_invocation: true

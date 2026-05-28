@@ -1,0 +1,6 @@
+interface:
+  display_name: Notarial Act Summary
+  short_description: Summarize notarial acts, parties, documents, dates, and pending review.
+  default_prompt: Use $notarial-act-summary to summarize this notarial act.
+policy:
+  allow_implicit_invocation: true

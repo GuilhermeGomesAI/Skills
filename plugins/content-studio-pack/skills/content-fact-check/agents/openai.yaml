@@ -1,0 +1,6 @@
+interface:
+  display_name: Content Fact Check
+  short_description: Verify content claims and suggest safer wording.
+  default_prompt: Use $content-fact-check to check these claims.
+policy:
+  allow_implicit_invocation: true

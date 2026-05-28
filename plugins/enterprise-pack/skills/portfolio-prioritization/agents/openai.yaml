@@ -1,0 +1,6 @@
+interface:
+  display_name: Portfolio Prioritization
+  short_description: Prioritize enterprise initiatives by value, risk, cost, capacity, and confidence.
+  default_prompt: Use $portfolio-prioritization to prioritize this portfolio.
+policy:
+  allow_implicit_invocation: true

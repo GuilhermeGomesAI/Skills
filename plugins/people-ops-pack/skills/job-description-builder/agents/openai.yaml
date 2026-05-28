@@ -1,0 +1,6 @@
+interface:
+  display_name: Job Description Builder
+  short_description: Draft role descriptions with responsibilities, requirements, outcomes, and review notes.
+  default_prompt: Use $job-description-builder to draft this job description.
+policy:
+  allow_implicit_invocation: true

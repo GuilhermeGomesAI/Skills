@@ -1,0 +1,6 @@
+interface:
+  display_name: Ad Copy
+  short_description: Draft marketplace and e-commerce ad copy with compliant claims and test variants.
+  default_prompt: Use $ad-copy to write this marketplace ad copy.
+policy:
+  allow_implicit_invocation: true

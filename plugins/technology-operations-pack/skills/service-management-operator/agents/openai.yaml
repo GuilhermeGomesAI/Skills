@@ -1,0 +1,6 @@
+interface:
+  display_name: Service Management Operator
+  short_description: Improve queue design, SLAs, escalation, change control, and support operations.
+  default_prompt: Use $service-management-operator to redesign this service-management workflow.
+policy:
+  allow_implicit_invocation: true

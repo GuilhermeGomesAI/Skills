@@ -1,0 +1,6 @@
+interface:
+  display_name: Legal Draft Assistant
+  short_description: Draft assistive legal text with assumptions and review warnings.
+  default_prompt: Use $legal-draft-assistant to prepare this legal draft.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Competitor Scan
+  short_description: Compare marketplace competitors using provided evidence, positioning, gaps, and risks.
+  default_prompt: Use $competitor-scan to analyze these competitors.
+policy:
+  allow_implicit_invocation: true

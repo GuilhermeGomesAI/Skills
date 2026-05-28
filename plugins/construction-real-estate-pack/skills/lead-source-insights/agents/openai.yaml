@@ -1,0 +1,6 @@
+interface:
+  display_name: Lead Source Insights
+  short_description: Analyze construction lead sources, quality signals, and routing implications.
+  default_prompt: Use $lead-source-insights to assess which lead sources are producing the best construction opportunities.
+policy:
+  allow_implicit_invocation: true

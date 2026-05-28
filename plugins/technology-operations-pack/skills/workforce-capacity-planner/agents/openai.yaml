@@ -1,0 +1,6 @@
+interface:
+  display_name: Workforce Capacity Planner
+  short_description: Design squad topology, role mix, staffing coverage, and operating-model assumptions.
+  default_prompt: Use $workforce-capacity-planner to design the right squad and role structure for this company.
+policy:
+  allow_implicit_invocation: true

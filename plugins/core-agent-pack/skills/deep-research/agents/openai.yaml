@@ -1,0 +1,8 @@
+interface:
+  display_name: "Deep Research"
+  short_description: "Research deeply with source discipline"
+  brand_color: "#111827"
+  default_prompt: "Use $deep-research to research this with current, high-quality sources."
+
+policy:
+  allow_implicit_invocation: true

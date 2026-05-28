@@ -1,0 +1,6 @@
+interface:
+  display_name: Real Estate Ops
+  short_description: Route real estate requests across listings, leads, replies, documents, visits, and follow-up.
+  default_prompt: Use $real-estate-ops to organize this real estate request.
+policy:
+  allow_implicit_invocation: true

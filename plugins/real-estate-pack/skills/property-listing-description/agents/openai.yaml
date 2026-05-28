@@ -1,0 +1,6 @@
+interface:
+  display_name: Property Listing Description
+  short_description: Write property listings from features, audience, constraints, and compliance notes.
+  default_prompt: Use $property-listing-description to write this property listing.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Script Writer
+  short_description: Write scripts and outlines for video, audio, and talks.
+  default_prompt: Use $script-writer to write a script for this idea.
+policy:
+  allow_implicit_invocation: true

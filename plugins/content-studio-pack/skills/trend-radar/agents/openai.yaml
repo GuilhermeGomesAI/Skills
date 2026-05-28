@@ -1,0 +1,6 @@
+interface:
+  display_name: Trend Radar
+  short_description: Assess trends and turn signals into content opportunities.
+  default_prompt: Use $trend-radar to find content opportunities in this niche.
+policy:
+  allow_implicit_invocation: true

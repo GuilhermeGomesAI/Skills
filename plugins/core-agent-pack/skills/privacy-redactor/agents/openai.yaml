@@ -1,0 +1,8 @@
+interface:
+  display_name: "Privacy Redactor"
+  short_description: "Redact sensitive or private data"
+  brand_color: "#111827"
+  default_prompt: "Use $privacy-redactor to minimize sensitive data before using this content."
+
+policy:
+  allow_implicit_invocation: true

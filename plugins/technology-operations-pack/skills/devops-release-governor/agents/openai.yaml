@@ -1,0 +1,6 @@
+interface:
+  display_name: DevOps Release Governor
+  short_description: Strengthen CI/CD, release controls, rollback readiness, and developer feedback loops.
+  default_prompt: Use $devops-release-governor to assess this delivery pipeline and release model.
+policy:
+  allow_implicit_invocation: true

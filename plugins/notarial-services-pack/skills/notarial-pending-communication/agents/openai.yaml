@@ -1,0 +1,6 @@
+interface:
+  display_name: Notarial Pending Communication
+  short_description: Draft clear messages about pending notarial documents and next steps.
+  default_prompt: Use $notarial-pending-communication to draft this pending-items message.
+policy:
+  allow_implicit_invocation: true

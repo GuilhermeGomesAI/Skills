@@ -1,0 +1,6 @@
+interface:
+  display_name: Employee Communication
+  short_description: Draft employee communications with clear tone, review needs, and sensitivity checks.
+  default_prompt: Use $employee-communication to draft this employee communication.
+policy:
+  allow_implicit_invocation: true

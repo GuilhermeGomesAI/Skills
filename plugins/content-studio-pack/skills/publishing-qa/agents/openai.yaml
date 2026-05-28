@@ -1,0 +1,6 @@
+interface:
+  display_name: Publishing QA
+  short_description: Audit drafts before publication.
+  default_prompt: Use $publishing-qa to review this draft before publishing.
+policy:
+  allow_implicit_invocation: true

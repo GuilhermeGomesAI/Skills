@@ -1,0 +1,6 @@
+interface:
+  display_name: Consulting Discovery
+  short_description: Structure consulting discovery notes into problems, goals, constraints, and questions.
+  default_prompt: Use $consulting-discovery to structure this discovery.
+policy:
+  allow_implicit_invocation: true

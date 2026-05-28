@@ -1,0 +1,21 @@
+{
+  "name": "real-estate-pack",
+  "version": "0.1.0",
+  "description": "Codex workflow pack for real estate agencies, brokers, and property operations.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "real-estate", "imobiliaria", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Real Estate Pack",
+    "shortDescription": "Listings, lead qualification, replies, document checklists, visit scripts, inspections, and follow-ups.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Write a property listing.", "Qualify this real estate lead.", "Prepare a viewing script."],
+    "brandColor": "#15803D"
+  }
+}

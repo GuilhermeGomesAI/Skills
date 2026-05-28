@@ -1,0 +1,6 @@
+interface:
+  display_name: Consulting Ops
+  short_description: Route consulting requests across discovery, diagnosis, proposals, plans, reports, and decks.
+  default_prompt: Use $consulting-ops to organize this consulting request.
+policy:
+  allow_implicit_invocation: true

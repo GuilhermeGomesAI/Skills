@@ -1,0 +1,6 @@
+interface:
+  display_name: Case Timeline Builder
+  short_description: Build legal case timelines from notes, documents, and events.
+  default_prompt: Use $case-timeline-builder to build this case timeline.
+policy:
+  allow_implicit_invocation: true

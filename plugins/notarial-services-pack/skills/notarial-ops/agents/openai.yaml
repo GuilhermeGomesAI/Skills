@@ -1,0 +1,6 @@
+interface:
+  display_name: Notarial Ops
+  short_description: Route notarial service requests into the right assistive workflow.
+  default_prompt: Use $notarial-ops to organize this notarial service request.
+policy:
+  allow_implicit_invocation: true

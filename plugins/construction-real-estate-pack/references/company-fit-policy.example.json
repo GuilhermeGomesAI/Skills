@@ -1,0 +1,85 @@
+{
+  "company_name": "Example Construtora",
+  "version": "2026-05-17",
+  "currency": "BRL",
+  "service_areas": [
+    {
+      "country": "BR",
+      "states": ["SP"],
+      "cities": ["Sao Paulo", "Barueri", "Osasco", "Santana de Parnaiba"],
+      "max_distance_km": 60,
+      "notes": "Projects outside this area require strategic review."
+    }
+  ],
+  "accepted_project_types": [
+    "residential_renovation",
+    "commercial_renovation",
+    "new_build_residential",
+    "multi_unit_development",
+    "retrofit",
+    "maintenance_contract"
+  ],
+  "excluded_project_types": [
+    "structural_design_only",
+    "emergency_repair_without_visit",
+    "unlicensed_work",
+    "public_bid_without_prior_approval",
+    "project_outside_service_area"
+  ],
+  "minimum_project_value": {
+    "default": 80000,
+    "exceptions": [
+      {"project_type": "maintenance_contract", "minimum": 25000},
+      {"project_type": "strategic_client", "minimum": 0, "review_required": true}
+    ]
+  },
+  "minimum_area_m2": {
+    "default": 40,
+    "exceptions": [
+      {"project_type": "maintenance_contract", "minimum": null}
+    ]
+  },
+  "capacity": {
+    "accepting_new_work": true,
+    "earliest_start_date": null,
+    "review_required_when": [
+      "requested_start_under_15_days",
+      "premium_finish_with_short_deadline",
+      "multiple_projects_same_client",
+      "supplier_dependency_unknown"
+    ]
+  },
+  "required_documents_by_stage": {
+    "triage": ["location", "scope_summary", "area_or_quantities", "timeline", "photos_or_drawings_if_available"],
+    "budget_calculation": ["drawings_or_measurements", "finish_level", "site_condition", "exclusions", "decision_contact"],
+    "proposal": ["approved_scope", "approved_price_basis", "payment_terms", "validity_period", "human_approval"]
+  },
+  "routing_sla": {
+    "first_response_hours": 4,
+    "missing_info_follow_up_hours": 24,
+    "site_visit_review_hours": 24,
+    "budget_handoff_hours": 8
+  },
+  "owners_by_route": {
+    "proceed_to_budget_calculation": "Estimating",
+    "request_missing_information": "Commercial intake",
+    "route_to_site_visit": "Technical visit coordinator",
+    "decline_or_low_priority": "Commercial manager",
+    "human_review_required": "Engineering or management review"
+  },
+  "risk_tolerance": {
+    "structural_change": "human_review_required",
+    "demolition": "human_review_required",
+    "permit_unclear": "human_review_required",
+    "no_drawings": "request_missing_information_or_site_visit",
+    "outside_service_area": "decline_or_low_priority_unless_exception",
+    "final_price_request_without_docs": "human_review_required"
+  },
+  "strategic_exceptions": [
+    {
+      "condition": "existing_key_account",
+      "allowed_routes": ["request_missing_information", "route_to_site_visit", "human_review_required"],
+      "approval_owner": "Commercial director"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: Risk Register
+  short_description: Create enterprise risk registers with owners, controls, mitigations, signals, and cadence.
+  default_prompt: Use $risk-register to build this risk register.
+policy:
+  allow_implicit_invocation: true

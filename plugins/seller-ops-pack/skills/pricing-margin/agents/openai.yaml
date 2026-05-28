@@ -1,0 +1,6 @@
+interface:
+  display_name: Pricing Margin
+  short_description: Review price, fees, margins, promos, and tradeoffs.
+  default_prompt: Use $pricing-margin to review these product margins.
+policy:
+  allow_implicit_invocation: true

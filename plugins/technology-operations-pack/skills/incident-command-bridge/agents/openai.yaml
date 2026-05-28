@@ -1,0 +1,6 @@
+interface:
+  display_name: Incident Command Bridge
+  short_description: Run major-incident ceremony, decision logs, stakeholder cadence, and recovery control.
+  default_prompt: Use $incident-command-bridge to structure this incident response and communication flow.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Legal Document Checklist
+  short_description: Create legal document checklists from matter type and provided context.
+  default_prompt: Use $legal-document-checklist to prepare this document checklist.
+policy:
+  allow_implicit_invocation: true

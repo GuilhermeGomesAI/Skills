@@ -1,0 +1,8 @@
+interface:
+  display_name: "Epistemic Challenge"
+  short_description: "Challenge weak claims before agreeing"
+  brand_color: "#111827"
+  default_prompt: "Use $epistemic-challenge to decide whether to agree, qualify, disagree, or research this premise."
+
+policy:
+  allow_implicit_invocation: true

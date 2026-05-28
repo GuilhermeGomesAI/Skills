@@ -1,0 +1,6 @@
+interface:
+  display_name: Payments Edge API Defense
+  short_description: Mapeia WAAP, API security, DDoS e edge defense para canais digitais de pagamento.
+  default_prompt: Use $payments-edge-api-defense para revisar esta exposição web e API.
+policy:
+  allow_implicit_invocation: true

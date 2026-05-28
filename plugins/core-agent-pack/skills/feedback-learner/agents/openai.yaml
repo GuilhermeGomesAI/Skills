@@ -1,0 +1,8 @@
+interface:
+  display_name: "Feedback Learner"
+  short_description: "Turn feedback into durable fixes"
+  brand_color: "#111827"
+  default_prompt: "Use $feedback-learner to turn this feedback into a durable workflow improvement."
+
+policy:
+  allow_implicit_invocation: true

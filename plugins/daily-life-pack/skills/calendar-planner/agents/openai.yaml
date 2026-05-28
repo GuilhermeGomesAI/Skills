@@ -1,0 +1,6 @@
+interface:
+  display_name: Calendar Planner
+  short_description: Build realistic daily and weekly schedules with focus blocks.
+  default_prompt: Use $calendar-planner to plan my day.
+policy:
+  allow_implicit_invocation: true

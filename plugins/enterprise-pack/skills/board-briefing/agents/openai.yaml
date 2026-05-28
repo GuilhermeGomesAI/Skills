@@ -1,0 +1,6 @@
+interface:
+  display_name: Board Briefing
+  short_description: Prepare board and committee briefings with decisions, risks, options, and asks.
+  default_prompt: Use $board-briefing to prepare this board briefing.
+policy:
+  allow_implicit_invocation: true

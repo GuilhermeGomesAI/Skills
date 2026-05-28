@@ -1,0 +1,6 @@
+interface:
+  display_name: Candidate Screening Assistant
+  short_description: Assist candidate screening with role criteria, evidence, and human review gates.
+  default_prompt: Use $candidate-screening-assistant to organize this candidate screen.
+policy:
+  allow_implicit_invocation: true

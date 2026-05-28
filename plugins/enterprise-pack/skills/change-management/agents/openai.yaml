@@ -1,0 +1,6 @@
+interface:
+  display_name: Change Management
+  short_description: Plan enterprise change impact, communications, training, adoption, and rollout cadence.
+  default_prompt: Use $change-management to plan this enterprise change.
+policy:
+  allow_implicit_invocation: true

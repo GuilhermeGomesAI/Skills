@@ -1,0 +1,6 @@
+interface:
+  display_name: Returns Disputes
+  short_description: Handle returns, refunds, disputes, and buyer escalations.
+  default_prompt: Use $returns-disputes to respond to this return issue.
+policy:
+  allow_implicit_invocation: true

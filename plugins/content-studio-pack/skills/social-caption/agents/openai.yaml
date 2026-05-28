@@ -1,0 +1,6 @@
+interface:
+  display_name: Social Caption
+  short_description: Write social captions, hooks, variants, and CTAs.
+  default_prompt: Use $social-caption to create captions for this post.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Salesforce Revenue Systems
+  short_description: Review CRM, RevOps, permissions, workflow logic, and quote-to-cash operating gaps.
+  default_prompt: Use $salesforce-revenue-systems to assess this Salesforce or CRM operating model.
+policy:
+  allow_implicit_invocation: true

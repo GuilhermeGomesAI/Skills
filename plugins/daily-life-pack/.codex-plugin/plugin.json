@@ -1,0 +1,35 @@
+{
+  "name": "daily-life-pack",
+  "version": "0.1.0",
+  "description": "360 Codex workflow pack for everyday personal productivity and life admin.",
+  "author": {
+    "name": "Rodrigo Pu",
+    "url": "https://github.com/rodrigopu"
+  },
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": [
+    "codex",
+    "skills",
+    "daily-life",
+    "personal-productivity",
+    "workflow-pack"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Daily Life Pack",
+    "shortDescription": "Everyday workflows for tasks, calendar, email, documents, spreadsheets, learning, home, travel, shopping, habits, family, career, and health admin.",
+    "longDescription": "A vertical Codex workflow pack for standard users who want practical help with personal organization, routine planning, communication, documents, spreadsheets, learning, buying decisions, travel, home admin, family logistics, career materials, and health administration without replacing professional advice.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": [
+      "Organize my week and tell me where to start.",
+      "Turn these notes into tasks and next actions.",
+      "Draft this email in a clear tone."
+    ],
+    "brandColor": "#0F766E"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: Construction Real Estate Ops
+  short_description: Orchestrate construction budget, qualification, visit, proposal, and handoff workflows.
+  default_prompt: Use $construction-real-estate-ops to organize this construction operations request.
+policy:
+  allow_implicit_invocation: true

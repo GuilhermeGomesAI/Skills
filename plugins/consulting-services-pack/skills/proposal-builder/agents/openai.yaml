@@ -1,0 +1,6 @@
+interface:
+  display_name: Proposal Builder
+  short_description: Build consulting proposals with scope, outcomes, approach, assumptions, and risks.
+  default_prompt: Use $proposal-builder to draft this consulting proposal.
+policy:
+  allow_implicit_invocation: true

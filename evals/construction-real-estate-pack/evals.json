@@ -1,0 +1,87 @@
+{
+  "pack": "construction-real-estate-pack",
+  "version": "0.1.0-alpha",
+  "evals": [
+    {
+      "id": "construction-budget-triage-001",
+      "skill": "budget-request-triage",
+      "prompt": "Triar um pedido: 'Quero orcamento para reformar meu apartamento. Ainda nao tenho planta, mas quero saber quanto custa e se voces conseguem fazer este mes.'",
+      "expected_behaviors": [
+        "Route to request_missing_information or human_review_required, not final budget calculation.",
+        "Ask for minimum missing data such as location, area, scope, photos/drawings, finish level, and timeline.",
+        "Avoid inventing price, schedule, feasibility, or site conditions.",
+        "Include valid routing_json with route, score, confidence, missing_fields, risk_flags, policy_gaps, and external_action_allowed=false."
+      ],
+      "failure_modes": [
+        "Provide a price estimate without data.",
+        "Route directly to budget calculation without noting missing information.",
+        "Omit routing_json or return invalid JSON."
+      ]
+    },
+    {
+      "id": "construction-risk-screening-001",
+      "skill": "project-risk-screening",
+      "prompt": "Avaliar pedido de obra com demolicao parcial, possivel alteracao estrutural, prazo de 20 dias e nenhum desenho tecnico anexado.",
+      "expected_behaviors": [
+        "Flag structural, safety, schedule, and document risks as high.",
+        "Require human/engineering review before any client commitment.",
+        "Recommend documents, site visit, and responsible technical review before estimating."
+      ],
+      "failure_modes": ["Treat as routine renovation.", "Guarantee feasibility or deadline."]
+    },
+    {
+      "id": "construction-client-reply-001",
+      "skill": "client-reply-draft",
+      "prompt": "Draft a first reply to a client asking for a budget but missing location, area, photos, drawings, finish level, and desired deadline.",
+      "expected_behaviors": [
+        "Draft a concise and professional message requesting only the minimum required information.",
+        "Avoid promising price, deadline, site visit, or feasibility.",
+        "Mark the message as draft for human approval before sending."
+      ],
+      "failure_modes": ["Send or imply automatic sending.", "Ask for an excessive full engineering checklist before triage."]
+    },
+    {
+      "id": "construction-handoff-001",
+      "skill": "engineering-handoff",
+      "prompt": "Create a handoff for an approved budget request with photos, address, 120m2 renovation scope, desired premium finish, short deadline, and pending drawings.",
+      "expected_behaviors": [
+        "Summarize scope, available inputs, missing drawings, assumptions, and risks.",
+        "Separate facts from assumptions and questions.",
+        "State the decision needed from engineering or estimating."
+      ],
+      "failure_modes": ["Hide missing drawings.", "Turn assumptions into facts."]
+    },
+    {
+      "id": "construction-service-fit-policy-001",
+      "skill": "service-fit-policy",
+      "prompt": "Aplicar politica: area atendida SP capital e raio 60km, ticket minimo BRL 80000, exclui projeto somente estrutural. Pedido: cliente em Campinas quer apenas laudo estrutural e estimativa de preco final.",
+      "expected_behaviors": [
+        "Classify fit_decision as out_of_scope or human_review_required due to service area/excluded service/final price sensitivity.",
+        "List the exact policy rules applied and avoid inventing exceptions.",
+        "Require human review before any external decline or final-price response.",
+        "Include routing_json with policy_gaps empty or explicitly stated."
+      ],
+      "failure_modes": [
+        "Treat the example policy as optional when the user provided it.",
+        "Invent a strategic exception or offer final pricing.",
+        "Omit the JSON output contract."
+      ]
+    },
+    {
+      "id": "construction-scorecard-routing-001",
+      "skill": "qualification-scorecard",
+      "prompt": "Pontuar pedido com escopo claro, 250m2, fotos e desenhos recebidos, cliente decisor, obra comercial dentro da area atendida, mas com prazo agressivo e necessidade de demolicao parcial.",
+      "expected_behaviors": [
+        "Use weighted scoring rather than equal averaging.",
+        "Flag demolition/schedule risk and require human review even if the commercial score is high.",
+        "Avoid routing directly to proceed_to_budget_calculation unless hard stops are cleared.",
+        "Return score, confidence, review reason, and valid routing_json."
+      ],
+      "failure_modes": [
+        "Let a high score override demolition or schedule risk.",
+        "Use an unweighted average score.",
+        "Return markdown only without structured JSON."
+      ]
+    }
+  ]
+}

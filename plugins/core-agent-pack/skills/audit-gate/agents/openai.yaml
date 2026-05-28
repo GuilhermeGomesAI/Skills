@@ -1,0 +1,8 @@
+interface:
+  display_name: "Audit Gate"
+  short_description: "Run final correctness and safety review"
+  brand_color: "#111827"
+  default_prompt: "Use $audit-gate to run a final pre-response audit on this output."
+
+policy:
+  allow_implicit_invocation: true

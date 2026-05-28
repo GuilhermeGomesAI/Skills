@@ -1,0 +1,6 @@
+interface:
+  display_name: Budget Intake Checklist
+  short_description: Validate whether the minimum construction intake data and documents are present.
+  default_prompt: Use $budget-intake-checklist to review the missing intake information for this construction request.
+policy:
+  allow_implicit_invocation: true

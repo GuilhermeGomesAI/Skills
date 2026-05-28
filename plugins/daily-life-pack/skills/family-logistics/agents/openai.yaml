@@ -1,0 +1,6 @@
+interface:
+  display_name: Family Logistics
+  short_description: Coordinate family schedules, tasks, and events.
+  default_prompt: Use $family-logistics to organize this family week.
+policy:
+  allow_implicit_invocation: true

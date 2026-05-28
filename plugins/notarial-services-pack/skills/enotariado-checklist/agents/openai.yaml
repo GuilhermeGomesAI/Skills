@@ -1,0 +1,6 @@
+interface:
+  display_name: e-Notariado Checklist
+  short_description: Prepare e-Notariado checklists from provided service context.
+  default_prompt: Use $enotariado-checklist to prepare this e-Notariado checklist.
+policy:
+  allow_implicit_invocation: true

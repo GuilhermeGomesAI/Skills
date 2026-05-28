@@ -1,0 +1,124 @@
+{
+  "version": "0.1.0-alpha",
+  "generated_for": "workflow-packs-for-codex",
+  "core_dependency": "core-agent-pack",
+  "packs": [
+    {
+      "name": "core-agent-pack",
+      "path": "plugins/core-agent-pack",
+      "role": "always_on_core",
+      "primary_skill": "core-agent",
+      "depends_on_core": false,
+      "review_gates": ["privacy", "evidence", "epistemic_challenge", "deliberation", "belief_firewall", "premortem", "human_review", "audit"],
+      "skills": ["core-agent", "intake-router", "tool-orchestrator", "deep-research", "belief-firewall", "devsecops-security-validator", "epistemic-challenge", "deliberation-council", "evidence-ledger", "premortem-engine", "privacy-redactor", "human-review-gate", "output-quality-gate", "audit-gate", "decision-log", "feedback-learner", "sop-builder", "scenario-planner"]
+    },
+    {
+      "name": "daily-life-pack",
+      "path": "plugins/daily-life-pack",
+      "role": "vertical_pack",
+      "primary_skill": "personal-ops",
+      "depends_on_core": true,
+      "review_gates": ["privacy", "professional_advice", "source_check_when_current"],
+      "skills": ["personal-ops", "task-inbox", "calendar-planner", "email-draft", "meeting-notes", "document-helper", "spreadsheet-helper", "learning-helper", "personal-finance-helper", "travel-planner", "home-admin", "shopping-research", "habit-tracker", "family-logistics", "life-project-planner", "personal-crm", "career-coach", "health-admin-helper"]
+    },
+    {
+      "name": "seller-ops-pack",
+      "path": "plugins/seller-ops-pack",
+      "role": "vertical_pack",
+      "primary_skill": "seller-ops",
+      "depends_on_core": true,
+      "review_gates": ["marketplace_policy", "claims", "pricing", "competitor_evidence", "customer_privacy"],
+      "skills": ["seller-ops", "marketplace-listing", "buyer-reply", "review-mining", "catalog-ops", "seller-report", "conversion-diagnostics", "competitor-scan", "ad-copy", "policy-risk-audit", "ads-campaign-ops", "pricing-margin", "inventory-replenishment", "marketplace-appeal", "returns-disputes", "product-launch-plan"]
+    },
+    {
+      "name": "content-studio-pack",
+      "path": "plugins/content-studio-pack",
+      "role": "vertical_pack",
+      "primary_skill": "content-studio",
+      "depends_on_core": true,
+      "review_gates": ["source_quality", "brand_voice", "claims", "copyright", "publishing_qa"],
+      "skills": ["content-studio", "content-brief", "script-writer", "editorial-calendar", "repurpose-engine", "brand-voice-keeper", "publishing-qa", "seo-content-ops", "social-caption", "content-fact-check", "performance-insights", "newsletter-builder", "sponsorship-proposal", "community-reply", "trend-radar"]
+    },
+    {
+      "name": "legal-office-pack",
+      "path": "plugins/legal-office-pack",
+      "role": "vertical_pack_regulated",
+      "primary_skill": "legal-office",
+      "depends_on_core": true,
+      "review_gates": ["attorney_review", "jurisdiction", "source_evidence", "client_confidentiality"],
+      "skills": ["legal-office", "legal-intake-triage", "case-timeline-builder", "legal-document-summarizer", "legal-document-checklist", "legal-draft-assistant", "legal-client-communication", "legal-consistency-audit"]
+    },
+    {
+      "name": "notarial-services-pack",
+      "path": "plugins/notarial-services-pack",
+      "role": "vertical_pack_regulated",
+      "primary_skill": "notarial-ops",
+      "depends_on_core": true,
+      "review_gates": ["notary_review", "document_originality", "identity_data_privacy", "jurisdiction"],
+      "skills": ["notarial-ops", "notarial-intake", "notarial-document-checklist", "notarial-data-precheck", "notarial-act-summary", "notarial-pending-communication", "enotariado-checklist", "notarial-faq-builder"]
+    },
+    {
+      "name": "consulting-services-pack",
+      "path": "plugins/consulting-services-pack",
+      "role": "vertical_pack",
+      "primary_skill": "consulting-ops",
+      "depends_on_core": true,
+      "review_gates": ["client_confidentiality", "evidence_quality", "scope_risk", "executive_review"],
+      "skills": ["consulting-ops", "consulting-discovery", "diagnosis-memo", "proposal-builder", "project-plan", "executive-report", "meeting-prep", "meeting-follow-up", "deck-outline-builder"]
+    },
+    {
+      "name": "people-ops-pack",
+      "path": "plugins/people-ops-pack",
+      "role": "vertical_pack_regulated",
+      "primary_skill": "people-ops",
+      "depends_on_core": true,
+      "review_gates": ["human_decision", "bias_check", "employment_law_review", "candidate_privacy"],
+      "skills": ["people-ops", "job-description-builder", "scorecard-builder", "candidate-screening-assistant", "interview-kit", "candidate-feedback", "onboarding-plan", "employee-communication"]
+    },
+    {
+      "name": "real-estate-pack",
+      "path": "plugins/real-estate-pack",
+      "role": "vertical_pack",
+      "primary_skill": "real-estate-ops",
+      "depends_on_core": true,
+      "review_gates": ["fair_housing", "listing_claims", "contract_review", "lead_privacy"],
+      "skills": ["real-estate-ops", "property-listing-description", "lead-qualification", "real-estate-lead-reply", "real-estate-document-checklist", "viewing-script", "inspection-report", "real-estate-follow-up"]
+    },
+    {
+      "name": "construction-real-estate-pack",
+      "path": "plugins/construction-real-estate-pack",
+      "role": "vertical_pack_regulated",
+      "primary_skill": "construction-real-estate-ops",
+      "depends_on_core": true,
+      "review_gates": ["scope_clarity", "engineering_review", "cost_assumption_review", "safety_review", "contract_review", "client_privacy"],
+      "skills": ["construction-real-estate-ops", "budget-request-triage", "scope-extraction", "qualification-scorecard", "budget-intake-checklist", "budget-calculation-readiness", "client-reply-draft", "site-visit-planner", "preliminary-cost-assumptions", "supplier-quote-request", "engineering-handoff", "proposal-brief-builder", "project-risk-screening", "document-permit-checklist", "pipeline-status-update", "service-fit-policy", "lead-source-insights"]
+    },
+    {
+      "name": "enterprise-pack",
+      "path": "plugins/enterprise-pack",
+      "role": "vertical_pack_regulated",
+      "primary_skill": "enterprise-ops",
+      "depends_on_core": true,
+      "review_gates": ["data_classification", "security_review", "legal_compliance_review", "audit_evidence", "executive_approval"],
+      "skills": ["enterprise-ops", "governance-policy", "data-classification", "access-review", "meeting-to-execution", "executive-brief", "knowledge-base-maintainer", "vendor-evaluation", "compliance-evidence-pack", "change-management", "incident-postmortem", "portfolio-prioritization", "procurement-assistant", "risk-register", "stakeholder-update", "enterprise-ai-adoption", "board-briefing", "audit-readiness", "operating-model-designer", "transformation-office"]
+    },
+    {
+      "name": "payments-enterprise-pack",
+      "path": "plugins/payments-enterprise-pack",
+      "role": "vertical_pack_regulated",
+      "primary_skill": "payments-ops",
+      "depends_on_core": true,
+      "review_gates": ["pci_scope", "fraud_review", "security_review", "customer_data_review", "regulatory_evidence", "executive_approval"],
+      "skills": ["payments-ops", "payments-capability-map", "payments-fraud-trust", "payments-data-protection", "payments-edge-api-defense", "payments-regulatory-readiness", "payments-resilience-architecture", "payments-operating-model", "payments-third-party-risk"]
+    },
+    {
+      "name": "technology-operations-pack",
+      "path": "plugins/technology-operations-pack",
+      "role": "cross_vertical_pack_regulated",
+      "primary_skill": "technology-ops",
+      "depends_on_core": true,
+      "review_gates": ["production_change_review", "security_review", "customer_impact_review", "people_data_review", "audit_evidence", "staffing_assumption_review"],
+      "skills": ["technology-ops", "cloudops-control-tower", "devops-release-governor", "platform-engineering-enablement", "sre-reliability-commander", "incident-command-bridge", "secops-detection-response", "database-reliability-steward", "salesforce-revenue-systems", "service-management-operator", "controls-assurance-automation", "workforce-capacity-planner"]
+    }
+  ]
+}

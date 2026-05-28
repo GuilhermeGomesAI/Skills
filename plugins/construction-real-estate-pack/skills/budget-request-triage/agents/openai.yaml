@@ -1,0 +1,6 @@
+interface:
+  display_name: Budget Request Triage
+  short_description: Route incoming construction budget requests safely based on fit, completeness, and risk.
+  default_prompt: Use $budget-request-triage to triage this incoming construction budget request.
+policy:
+  allow_implicit_invocation: true

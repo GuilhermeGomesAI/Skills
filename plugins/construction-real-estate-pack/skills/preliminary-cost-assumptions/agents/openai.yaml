@@ -1,0 +1,6 @@
+interface:
+  display_name: Preliminary Cost Assumptions
+  short_description: Frame bounded early cost assumptions without pretending to be a final estimate.
+  default_prompt: Use $preliminary-cost-assumptions to frame early cost assumptions for this request.
+policy:
+  allow_implicit_invocation: true

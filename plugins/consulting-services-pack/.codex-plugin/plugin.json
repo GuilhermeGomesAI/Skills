@@ -1,0 +1,21 @@
+{
+  "name": "consulting-services-pack",
+  "version": "0.1.0",
+  "description": "Codex workflow pack for consultants and professional services teams.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "consulting", "professional-services", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Consulting Services Pack",
+    "shortDescription": "Discovery, diagnosis, proposals, project plans, executive reports, meeting prep, follow-up, and deck outlines.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Turn these client notes into a diagnosis memo.", "Draft a consulting proposal.", "Prepare a meeting agenda and follow-up."],
+    "brandColor": "#1D4ED8"
+  }
+}

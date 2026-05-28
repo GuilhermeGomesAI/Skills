@@ -1,0 +1,8 @@
+interface:
+  display_name: "Intake Router"
+  short_description: "Route ambiguous or multi-step requests"
+  brand_color: "#111827"
+  default_prompt: "Use $intake-router to classify this request and choose the right workflow."
+
+policy:
+  allow_implicit_invocation: true

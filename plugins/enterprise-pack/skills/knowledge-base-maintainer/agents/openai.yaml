@@ -1,0 +1,6 @@
+interface:
+  display_name: Knowledge Base Maintainer
+  short_description: Maintain enterprise knowledge articles, gaps, owners, sources, and review cadence.
+  default_prompt: Use $knowledge-base-maintainer to update this knowledge base content.
+policy:
+  allow_implicit_invocation: true

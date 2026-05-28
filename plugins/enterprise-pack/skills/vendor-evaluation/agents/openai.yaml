@@ -1,0 +1,6 @@
+interface:
+  display_name: Vendor Evaluation
+  short_description: Compare enterprise vendors by requirements, evidence, risks, gaps, and decision criteria.
+  default_prompt: Use $vendor-evaluation to compare these vendors.
+policy:
+  allow_implicit_invocation: true

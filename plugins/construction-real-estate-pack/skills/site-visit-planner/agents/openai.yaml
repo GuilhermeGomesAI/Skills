@@ -1,0 +1,6 @@
+interface:
+  display_name: Site Visit Planner
+  short_description: Prepare site visits with objectives, questions, documents, and review gates.
+  default_prompt: Use $site-visit-planner to prepare the site-visit plan for this construction request.
+policy:
+  allow_implicit_invocation: true

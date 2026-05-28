@@ -1,0 +1,6 @@
+interface:
+  display_name: Service Fit Policy
+  short_description: Apply service-fit policy to construction opportunities using explicit routing rules.
+  default_prompt: Use $service-fit-policy to decide whether this request fits the construction service policy.
+policy:
+  allow_implicit_invocation: true

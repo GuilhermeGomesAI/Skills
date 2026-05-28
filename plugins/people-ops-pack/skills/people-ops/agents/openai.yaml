@@ -1,0 +1,6 @@
+interface:
+  display_name: People Ops
+  short_description: Route HR and recruiting requests with review-first people safeguards.
+  default_prompt: Use $people-ops to organize this people operations request.
+policy:
+  allow_implicit_invocation: true

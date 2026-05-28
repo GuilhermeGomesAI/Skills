@@ -1,0 +1,117 @@
+{
+  "version": "0.1.0-alpha",
+  "status": "gtm_candidate_pending_external_evidence",
+  "automated_gates": [
+    {
+      "name": "pack_structure_validation",
+      "status": "required_in_ci",
+      "script": "scripts/validate-pack-structure.ps1"
+    },
+    {
+      "name": "audit_asset_validation",
+      "status": "required_in_ci",
+      "script": "scripts/validate-audit-assets.ps1"
+    },
+    {
+      "name": "required_eval_schema_validation",
+      "status": "required_in_ci",
+      "script": "scripts/validate-audit-assets.ps1",
+      "coverage": ["core-agent-pack", "enterprise-pack", "seller-ops-pack", "construction-real-estate-pack", "technology-operations-pack"]
+    },
+    {
+      "name": "behavior_eval_contract_validation",
+      "status": "required_in_ci",
+      "script": "scripts/run-behavior-evals.ps1 -EvalPath evals/core-agent-pack/behavior-evals.json -PlanOnly",
+      "coverage": ["core-agent-pack"],
+      "scope": ["behavior_eval_schema", "critical_expected_behaviors", "capability_contract", "result_contract"]
+    },
+    {
+      "name": "machine_readable_connection_automation_validation",
+      "status": "required_in_ci",
+      "script": "scripts/validate-audit-assets.ps1",
+      "scope": [
+        "tool_catalog_ids",
+        "connection_candidate_tool_ids",
+        "automation_template_schema",
+        "approval_required",
+        "regulated_pack_human_review",
+        "guide_matrix_source_of_truth"
+      ]
+    },
+    {
+      "name": "core_pack_validation",
+      "status": "required_in_ci",
+      "script": "scripts/validate-core-agent-pack.ps1"
+    },
+    {
+      "name": "powershell_install_smoke_test_all_packs",
+      "status": "required_in_ci",
+      "script": "scripts/smoke-test-install.ps1",
+      "coverage": "all_packs",
+      "scope": ["plugin_install", "skill_fallbacks", "installed_matrix_copy", "post_install_prompt_generation", "marketplace_path_resolution"]
+    },
+    {
+      "name": "shell_install_smoke_test_all_packs",
+      "status": "required_in_ci",
+      "script": "scripts/smoke-test-install.sh",
+      "coverage": "all_packs",
+      "scope": ["plugin_install", "skill_fallbacks", "installed_matrix_copy", "post_install_prompt_generation", "marketplace_path_resolution"]
+    },
+    {
+      "name": "private_repo_powershell_install_smoke_core_pack",
+      "status": "required_in_ci",
+      "script": "scripts/smoke-test-private-install.ps1",
+      "coverage": ["core-agent-pack"],
+      "scope": ["github_api_zipball_download", "github_token_auth", "temp_archive_cleanup", "token_non_persistence", "marketplace_path_resolution"]
+    },
+    {
+      "name": "private_repo_shell_install_smoke_core_pack",
+      "status": "required_in_ci",
+      "script": "scripts/smoke-test-private-install.sh",
+      "coverage": ["core-agent-pack"],
+      "scope": ["github_api_zipball_download", "github_token_auth", "temp_archive_cleanup", "token_non_persistence", "marketplace_path_resolution"]
+    }
+  ],
+  "manual_gates_before_paid_distribution": [
+    {
+      "name": "github_actions_green_on_main",
+      "status": "pending_external_confirmation"
+    },
+    {
+      "name": "behavioral_eval_execution_core_pack",
+      "status": "pending_real_agent_eval_run",
+      "script": "scripts/run-behavior-evals.ps1",
+      "required_artifacts": ["eval-results.json", "transcripts", "judge_summary"]
+    },
+    {
+      "name": "codex_cli_real_install_test",
+      "status": "pending_clean_machine_test"
+    },
+    {
+      "name": "windows_codex_exe_access_denied_path_test",
+      "status": "pending_clean_machine_test"
+    },
+    {
+      "name": "private_repo_customer_token_install_test",
+      "status": "pending_clean_machine_test",
+      "notes": "CI now covers GitHub token download path. This gate remains for a customer-like machine using GH_TOKEN/GITHUB_TOKEN or gh auth outside CI."
+    },
+    {
+      "name": "connector_authorization_flow_test",
+      "status": "pending_clean_machine_test"
+    },
+    {
+      "name": "automation_approval_flow_test",
+      "status": "pending_clean_machine_test"
+    },
+    {
+      "name": "tag_or_release_v0.1.0-alpha",
+      "status": "pending_git_tag_or_github_release"
+    },
+    {
+      "name": "regulated_niche_human_review",
+      "status": "pending_specialist_review",
+      "packs": ["legal-office-pack", "notarial-services-pack", "people-ops-pack", "construction-real-estate-pack", "enterprise-pack", "payments-enterprise-pack", "technology-operations-pack"]
+    }
+  ]
+}

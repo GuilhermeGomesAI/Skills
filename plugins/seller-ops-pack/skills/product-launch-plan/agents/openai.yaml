@@ -1,0 +1,6 @@
+interface:
+  display_name: Product Launch Plan
+  short_description: Plan marketplace launches across listing, stock, ads, and support.
+  default_prompt: Use $product-launch-plan to plan this product launch.
+policy:
+  allow_implicit_invocation: true

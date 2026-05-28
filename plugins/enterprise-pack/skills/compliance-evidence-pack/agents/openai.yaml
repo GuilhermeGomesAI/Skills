@@ -1,0 +1,6 @@
+interface:
+  display_name: Compliance Evidence Pack
+  short_description: Organize control evidence, owners, gaps, stale artifacts, and audit packets.
+  default_prompt: Use $compliance-evidence-pack to organize this compliance evidence.
+policy:
+  allow_implicit_invocation: true

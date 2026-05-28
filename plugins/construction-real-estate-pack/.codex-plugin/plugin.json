@@ -1,0 +1,21 @@
+{
+  "name": "construction-real-estate-pack",
+  "version": "0.1.0",
+  "description": "Codex workflow pack for construction companies and real-estate developers handling budget requests, qualification, routing, site visits, proposals, and project intake.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "construction", "construtora", "imobiliaria", "orcamento", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Construction Real Estate Pack",
+    "shortDescription": "Budget request triage, scope extraction, qualification, routing, site visits, supplier quotes, and proposal handoff.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Triar este pedido de orcamento de obra.", "Classificar se devemos seguir com o calculo do orcamento.", "Preparar perguntas faltantes para o cliente."],
+    "brandColor": "#B45309"
+  }
+}

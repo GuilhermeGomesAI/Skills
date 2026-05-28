@@ -1,0 +1,6 @@
+interface:
+  display_name: Notarial FAQ Builder
+  short_description: Build notarial FAQs with safe wording, assumptions, and review needs.
+  default_prompt: Use $notarial-faq-builder to draft this notarial FAQ.
+policy:
+  allow_implicit_invocation: true

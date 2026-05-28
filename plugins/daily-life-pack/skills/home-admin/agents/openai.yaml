@@ -1,0 +1,6 @@
+interface:
+  display_name: Home Admin
+  short_description: Organize bills, maintenance, chores, and home routines.
+  default_prompt: Use $home-admin to organize these household tasks.
+policy:
+  allow_implicit_invocation: true

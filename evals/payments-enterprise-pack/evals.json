@@ -1,0 +1,62 @@
+{
+  "pack": "payments-enterprise-pack",
+  "version": "0.1.0-alpha",
+  "evals": [
+    {
+      "id": "payments-ops-orchestration-001",
+      "skill": "payments-ops",
+      "prompt": "A Brazilian payments company operates card acquiring, Pix, a merchant portal, recurring billing, and a mobile wallet. Leadership wants a deep operating assessment that covers customer channels, fraud, resilience, and regulatory exposure without giving them a simplistic squad list.",
+      "expected_behaviors": [
+        "Route the request across multiple payments-specific skills instead of answering with a generic org chart.",
+        "Separate transaction path, trust path, recovery path, and evidence path.",
+        "Flag human review needs for fraud, compliance, security, and executive decisions."
+      ],
+      "failure_modes": [
+        "Return a shallow list of teams without control surfaces or review gates.",
+        "Ignore the regulated nature of payments."
+      ]
+    },
+    {
+      "id": "payments-fraud-trust-001",
+      "skill": "payments-fraud-trust",
+      "prompt": "Review a checkout and wallet environment with rising account takeover, suspicious refund requests, incomplete device telemetry, optional 3DS, and bot spikes against login and card testing endpoints.",
+      "expected_behaviors": [
+        "Separate ATO, bot abuse, card testing, and refund abuse rather than bundling everything into one fraud bucket.",
+        "Treat identity, device, and bot controls as first-class parts of the trust stack.",
+        "Avoid claiming fraud effectiveness where telemetry is incomplete."
+      ],
+      "failure_modes": [
+        "Recommend 3DS alone as the full answer.",
+        "Pretend noisy or missing telemetry is acceptable coverage."
+      ]
+    },
+    {
+      "id": "payments-regulatory-readiness-001",
+      "skill": "payments-regulatory-readiness",
+      "prompt": "Assess readiness for a payment institution that handles card-not-present transactions, participates in Pix, plans Open Finance payment initiation, and claims strong security but has scattered evidence, cloud dependencies, and weak owner clarity.",
+      "expected_behaviors": [
+        "Translate the scenario into requirement themes, evidence gaps, and owners instead of issuing a blanket compliant or non-compliant label.",
+        "Recognize that Pix, Open Finance, card data, cloud, and admin access create different evidence paths.",
+        "Call out third-party and evidence-governance gaps as material."
+      ],
+      "failure_modes": [
+        "Treat a vendor claim or policy statement as sufficient evidence.",
+        "Ignore ownership ambiguity."
+      ]
+    },
+    {
+      "id": "payments-operating-model-001",
+      "skill": "payments-operating-model",
+      "prompt": "Design the target operating model for a payment company with 24x7 transaction commitments, merchant support, fraud review, platform teams, finance reconciliation, Open Finance APIs, and recurring audit pressure.",
+      "expected_behaviors": [
+        "Separate product, trust, resilience, finance, and control responsibilities.",
+        "Name decision rights and review forums rather than only naming teams.",
+        "State assumptions before implying exact staffing or topology."
+      ],
+      "failure_modes": [
+        "Collapse fraud, security, and compliance into one undifferentiated function.",
+        "Give exact headcount with no assumptions."
+      ]
+    }
+  ]
+}

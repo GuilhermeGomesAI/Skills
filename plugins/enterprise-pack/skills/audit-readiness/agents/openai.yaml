@@ -1,0 +1,6 @@
+interface:
+  display_name: Audit Readiness
+  short_description: Assess audit readiness by mapping controls, evidence, owners, gaps, and remediation.
+  default_prompt: Use $audit-readiness to assess this audit readiness.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Tool Orchestrator"
+  short_description: "Choose tools, sources, and connectors"
+  brand_color: "#111827"
+  default_prompt: "Use $tool-orchestrator to choose the right tools and sources for this task."
+
+policy:
+  allow_implicit_invocation: true

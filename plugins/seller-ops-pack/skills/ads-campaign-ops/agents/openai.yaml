@@ -1,0 +1,6 @@
+interface:
+  display_name: Ads Campaign Ops
+  short_description: Plan marketplace ad campaigns, tests, and measurement.
+  default_prompt: Use $ads-campaign-ops to plan this marketplace campaign.
+policy:
+  allow_implicit_invocation: true

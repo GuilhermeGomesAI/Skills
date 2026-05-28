@@ -1,0 +1,6 @@
+interface:
+  display_name: Incident Postmortem
+  short_description: Structure incident timelines, impact, causes, corrective actions, owners, and prevention.
+  default_prompt: Use $incident-postmortem to structure this incident postmortem.
+policy:
+  allow_implicit_invocation: true

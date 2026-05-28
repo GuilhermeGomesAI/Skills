@@ -1,0 +1,6 @@
+interface:
+  display_name: Onboarding Plan
+  short_description: Create onboarding plans with milestones, owners, learning goals, and check-ins.
+  default_prompt: Use $onboarding-plan to create this onboarding plan.
+policy:
+  allow_implicit_invocation: true

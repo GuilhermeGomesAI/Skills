@@ -1,0 +1,6 @@
+interface:
+  display_name: Seller Ops
+  short_description: Route e-commerce and marketplace requests across listings, buyers, reviews, catalog, reports, ads, pricing, inventory, and risk.
+  default_prompt: Use $seller-ops to organize this seller operations request.
+policy:
+  allow_implicit_invocation: true

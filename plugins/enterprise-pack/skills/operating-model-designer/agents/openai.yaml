@@ -1,0 +1,6 @@
+interface:
+  display_name: Operating Model Designer
+  short_description: Design operating models with roles, decision rights, forums, cadences, metrics, and handoffs.
+  default_prompt: Use $operating-model-designer to design this operating model.
+policy:
+  allow_implicit_invocation: true

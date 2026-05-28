@@ -1,0 +1,6 @@
+interface:
+  display_name: Payments Capability Map
+  short_description: Mapeia capacidades, aplicações, controles e superfícies críticas de uma empresa de pagamentos.
+  default_prompt: Use $payments-capability-map para mapear esta operação de pagamentos.
+policy:
+  allow_implicit_invocation: true

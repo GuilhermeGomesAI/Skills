@@ -1,0 +1,6 @@
+interface:
+  display_name: SEO Content Ops
+  short_description: Plan SEO content around intent, outline, and gaps.
+  default_prompt: Use $seo-content-ops to improve this article for search.
+policy:
+  allow_implicit_invocation: true

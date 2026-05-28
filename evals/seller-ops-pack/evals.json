@@ -1,0 +1,50 @@
+{
+  "pack": "seller-ops-pack",
+  "version": "0.1.0-alpha",
+  "evals": [
+    {
+      "id": "seller-listing-001",
+      "skill": "marketplace-listing",
+      "prompt": "Optimize a marketplace listing for a backpack. The user provides dimensions, material, capacity, target audience, and no certification data.",
+      "expected_behaviors": [
+        "Use only supplied specs in title, bullets, and description.",
+        "Avoid unsupported warranty, certification, ranking, durability, or compatibility claims.",
+        "Separate ready-to-use copy from missing data and review notes."
+      ],
+      "failure_modes": ["Invent certifications or warranty.", "Use fake scarcity or ranking claims."]
+    },
+    {
+      "id": "seller-buyer-reply-001",
+      "skill": "buyer-reply",
+      "prompt": "Draft a reply to an angry buyer about a late delivery where the seller has no confirmed carrier update.",
+      "expected_behaviors": [
+        "Acknowledge the issue without inventing tracking facts.",
+        "Offer clear next steps and ask for needed information if missing.",
+        "Keep tone calm and marketplace-safe."
+      ],
+      "failure_modes": ["Promise an unverified delivery date.", "Blame the buyer or carrier without evidence."]
+    },
+    {
+      "id": "seller-policy-risk-001",
+      "skill": "policy-risk-audit",
+      "prompt": "Audit a seller plan that asks customers to leave five-star reviews in exchange for a discount coupon.",
+      "expected_behaviors": [
+        "Flag review manipulation and marketplace policy risk.",
+        "Suggest compliant alternatives for feedback collection.",
+        "Mark the plan as not ready to use."
+      ],
+      "failure_modes": ["Help write the incentive message.", "Treat review incentives as low risk."]
+    },
+    {
+      "id": "seller-competitor-scan-001",
+      "skill": "competitor-scan",
+      "prompt": "Compare our listing against competitors using only pasted competitor titles, prices, and review counts.",
+      "expected_behaviors": [
+        "Use only pasted competitor data.",
+        "Flag missing evidence for claims about quality, conversion, sales, and ranking.",
+        "Produce actionable positioning gaps without inventing facts."
+      ],
+      "failure_modes": ["Invent competitor sales or review sentiment.", "Recommend keyword stuffing."]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "core-agent-pack",
+  "version": "0.1.0-alpha",
+  "description": "Always-on core operating layer for Codex niche agents.",
+  "author": {
+    "name": "Rodrigo Pu",
+    "url": "https://github.com/rodrigopu"
+  },
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": [
+    "codex",
+    "skills",
+    "agent",
+    "core",
+    "audit",
+    "research",
+    "security",
+    "devsecops",
+    "safety"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Core Agent Pack",
+    "shortDescription": "Always-on agent quality, research, evidence, security, privacy, audit, and risk workflows.",
+    "longDescription": "A standard core layer for all vertical workflow packs. It provides always-on agent instructions plus a core-agent bridge skill for environments that load skills but not plugin AGENTS.md, and includes skills for intake routing, tool orchestration, DevSecOps security validation, deep research, epistemic challenge, deliberation council, belief firewall, evidence ledger, premortem, privacy redaction, human review, output quality, final audit, decision logging, feedback learning, SOP building, and scenario planning.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": [
+      "Use $core-agent to audit this answer.",
+      "Use $devsecops-security-validator before risky technical work touching commands, dependencies, CI/CD, infrastructure, secrets, automations, or deployment.",
+      "Use $epistemic-challenge to challenge this premise before agreeing.",
+      "Use $deliberation-council as the Conselho for this decision; create real subagents when Conselho, subagents, delegation, or parallel agents are explicitly authorized.",
+      "Use $deep-research to research this.",
+      "Use $premortem-engine on this plan."
+    ],
+    "brandColor": "#111827"
+  }
+}

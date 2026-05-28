@@ -1,0 +1,21 @@
+{
+  "name": "legal-office-pack",
+  "version": "0.1.0",
+  "description": "Assistive Codex workflow pack for legal offices with review-first guardrails.",
+  "author": {"name": "Rodrigo Pu", "url": "https://github.com/rodrigopu"},
+  "homepage": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "repository": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+  "license": "UNLICENSED",
+  "keywords": ["codex", "skills", "legal", "law-office", "workflow-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Legal Office Pack",
+    "shortDescription": "Assistive workflows for legal intake, timelines, summaries, checklists, drafts, client communication, and consistency audit.",
+    "developerName": "Rodrigo Pu",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/rodrigopu/Workflow-Packs-for-Codex",
+    "defaultPrompt": ["Summarize this case intake.", "Build a timeline from these documents.", "Audit this legal draft for inconsistencies."],
+    "brandColor": "#374151"
+  }
+}

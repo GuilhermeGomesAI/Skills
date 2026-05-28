@@ -1,0 +1,6 @@
+interface:
+  display_name: Performance Insights
+  short_description: Analyze content metrics and suggest next experiments.
+  default_prompt: Use $performance-insights to analyze these content results.
+policy:
+  allow_implicit_invocation: true

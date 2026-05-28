@@ -1,0 +1,6 @@
+interface:
+  display_name: Meeting Notes
+  short_description: Summarize meetings into decisions and action items.
+  default_prompt: Use $meeting-notes to summarize this meeting.
+policy:
+  allow_implicit_invocation: true
